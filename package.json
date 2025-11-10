@@ -1,0 +1,16 @@
+{
+  "name": "galeria-cca",
+  "version": "1.0.0",
+  "description": "Galeria de mídias do iCloud.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Nekerxd",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "node-fetch": "^2.7.0"
+  }
+}

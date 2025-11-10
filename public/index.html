@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- ... seu head ... -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Galeria CCA Mídias </h1>
+        <p class="subtitle">iCloud Photos & Videos</p>
+    </header>
+    
+    <div id="gallery-container">
+        <div id="gallery-grid" class="gallery-grid">
+            <!-- As fotos e vídeos serão inseridos aqui -->
+        </div>
+        <div id="bottom-sentinel" class="sentinel"></div>
+    </div>
+
+    <div id="loading">
+        <div class="loader"></div>
+        <div class="loading-indicator">Carregando mídias...</div>
+    </div>
+
+    <!-- ****** NOVA ESTRUTURA DO MODAL ****** -->
+    <div id="modal" class="modal">
+        <div id="modal-overlay" class="modal-overlay"></div>
+        <div class="modal-main-content">
+            <div id="modal-content" class="modal-content">
+                <!-- A imagem ou vídeo em alta resolução virá aqui -->
+            </div>
+            <div class="modal-actions">
+                <a id="modal-download-btn" class="modal-button" href="#" download>Baixar</a>
+            </div>
+        </div>
+        <button id="modal-close-btn" class="modal-close-btn">&times;</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
